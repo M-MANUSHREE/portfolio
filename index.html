@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manu Shree M | Co-Founder of MTRX TECH | Web Developer & Active Learner</title>
+    <meta name="description" content="Personal portfolio of Manu Shree M, Co-Founder of MTRX TECH, Web Developer, and Active Learner. Showcasing software projects, web development, skills, and technical journey.">
+    <meta name="keywords" content="Manu Shree M, MTRX TECH, Co-Founder, Web Developer, Active Learner, Ramco Institute of Technology, Portfolio, Software Engineering, Java, Python, C++">
+    <meta name="author" content="Manu Shree M">
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:title" content="Manu Shree M | Co-Founder of MTRX TECH">
+    <meta property="og:description" content="Co-Founder of MTRX TECH, Web Developer, and Active Learner passionate about building modern web solutions and technology.">
+    <meta property="og:type" content="website">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%237c5cff'/><text x='50%' y='65%' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='16' font-weight='800' font-family='sans-serif'>M</text></svg>">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Scroll Progress Indicator -->
+    <div id="scrollProgress" class="scroll-progress-bar"></div>
+
+    <!-- Header & Navigation -->
+    <header id="header">
+        <nav class="navbar">
+            <a href="#home" class="logo">
+                <span class="logo-bracket">&lt;</span>Manu<span class="logo-dot">Shree</span><span class="logo-bracket">/&gt;</span>
+            </a>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-item active"><i class="fa-solid fa-house"></i> Home</a></li>
+                <li><a href="#about" class="nav-item"><i class="fa-solid fa-user"></i> About</a></li>
+                <li><a href="#skills" class="nav-item"><i class="fa-solid fa-laptop-code"></i> Skills</a></li>
+                <li><a href="#projects" class="nav-item"><i class="fa-solid fa-diagram-project"></i> Projects</a></li>
+                <li><a href="#education" class="nav-item"><i class="fa-solid fa-graduation-cap"></i> Education</a></li>
+                <li><a href="#learning" class="nav-item"><i class="fa-solid fa-award"></i> Journey</a></li>
+                <li><a href="#contact" class="nav-item"><i class="fa-solid fa-paper-plane"></i> Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="#contact" class="nav-cta-btn">
+                    <span>Let's Talk</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+                <button class="menu-btn" id="menuToggle" aria-label="Toggle Navigation Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-bg-glow glow-1"></div>
+            <div class="hero-bg-glow glow-2"></div>
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="status-pill">
+                        <span class="status-dot"></span>
+                        <span>Available for Internships & Opportunities</span>
+                    </div>
+
+                    <p class="greeting-text">Hello, World! I am</p>
+                    <h1 class="hero-name">Manu Shree M</h1>
+                    
+                    <div class="role-wrapper">
+                        <span class="role-static">I am a </span>
+                        <span class="role-dynamic" id="typewriter"></span>
+                        <span class="cursor">&nbsp;</span>
+                    </div>
+
+                    <p class="hero-desc">
+                        Co-Founder of <span class="highlight">MTRX TECH</span>, Web Developer, and Active Learner. 
+                        Dedicated to building high-impact platforms, scalable digital products, and crafting elegant software solutions.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>Explore Projects</span>
+                            <i class="fa-solid fa-arrow-down"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <span>Contact Me</span>
+                            <i class="fa-regular fa-envelope"></i>
+                        </a>
+                        <a href="#about" class="btn btn-outline" id="viewBioBtn">
+                            <span>View Bio</span>
+                            <i class="fa-regular fa-id-card"></i>
+                        </a>
+                    </div>
+
+                    <div class="hero-socials">
+                        <span class="social-label">Connect:</span>
+                        <a href="https://github.com/M-MANUSHREE/portfolio" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub Profile">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/manushree-m" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn Profile">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="mailto:manushreem86@gmail.com" class="social-icon" aria-label="Email Me">
+                            <i class="fa-solid fa-envelope"></i>
+                        </a>
+                        <a href="#skills" class="social-icon" aria-label="Coding Skills">
+                            <i class="fa-solid fa-code"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Visual with Her Photo -->
+                <div class="hero-visual">
+                    <div class="photo-card-wrapper">
+                        <div class="photo-glow"></div>
+                        <div class="photo-frame" id="heroPhotoFrame">
+                            <img alt="Manu Shree M - Co-Founder MTRX TECH & Web Developer" class="profile-photo" id="heroPhoto" draggable="false">
+                            <div class="photo-overlay"></div>
+                            <div class="photo-shield" title="Protected Content"></div>
+                        </div>
+
+                        <!-- Floating Badges -->
+                        <div class="floating-badge badge-top-right">
+                            <div class="badge-icon"><i class="fa-solid fa-rocket"></i></div>
+                            <div class="badge-content">
+                                <span class="badge-title">MTRX TECH</span>
+                                <span class="badge-subtitle">Co-Founder</span>
+                            </div>
+                        </div>
+
+                        <div class="floating-badge badge-bottom-left">
+                            <div class="badge-icon"><i class="fa-solid fa-building-columns"></i></div>
+                            <div class="badge-content">
+                                <span class="badge-title">Ramco Institute of Technology</span>
+                                <span class="badge-subtitle">Computer Science</span>
+                            </div>
+                        </div>
+
+                        <div class="floating-badge badge-center-left">
+                            <div class="badge-icon tech-pulse"><i class="fa-solid fa-laptop-code"></i></div>
+                            <div class="badge-content">
+                                <span class="badge-title">Web Developer</span>
+                                <span class="badge-subtitle">Active Learner</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <a href="#about" class="scroll-down-hint" aria-label="Scroll to About Section">
+                <div class="mouse-icon">
+                    <div class="mouse-wheel"></div>
+                </div>
+            </a>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="section about-section">
+            <div class="section-title">
+                <div class="section-tag">
+                    <i class="fa-solid fa-sparkles"></i>
+                    <span>GET TO KNOW ME</span>
+                </div>
+                <h2>About Myself</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-card-profile">
+                    <div class="about-avatar-box" id="aboutAvatarBox">
+                        <img alt="Manu Shree M" class="about-avatar-img" id="aboutAvatar" draggable="false">
+                        <div class="avatar-ring"></div>
+                        <div class="photo-shield" title="Protected Content"></div>
+                    </div>
+                    <h3 class="about-card-name">Manu Shree M</h3>
+                    <p class="about-card-role">Co-Founder of MTRX TECH</p>
+                    <p class="about-card-inst">Web Developer & Active Learner</p>
+                    
+                    <div class="quick-status">
+                        <span class="status-indicator"></span>
+                        <span>Co-Founder, MTRX TECH</span>
+                    </div>
+
+                    <div class="about-quick-pills">
+                        <span class="pill"><i class="fa-solid fa-laptop-code"></i> Web Dev</span>
+                        <span class="pill"><i class="fa-solid fa-brain"></i> DSA</span>
+                        <span class="pill"><i class="fa-solid fa-gears"></i> Systems</span>
+                        <span class="pill"><i class="fa-solid fa-database"></i> Database</span>
+                    </div>
+                </div>
+
+                <div class="about-text-content">
+                    <div class="about-greeting">
+                        <h3>Transforming Ideas into Digital Solutions</h3>
+                    </div>
+                    
+                    <p class="lead-p">
+                        I am the <strong>Co-Founder of MTRX TECH</strong>, a passionate <strong>Web Developer</strong>, and an <strong>Active Learner</strong>, driven by a vision to build impactful software platforms, scalable architectures, and innovative digital solutions.
+                    </p>
+                    
+                    <p>
+                        My journey centers around developing software that is not only functional but also intuitive and reliable. From building platforms like <em>TalentTrack</em> to engineering practical tools like the <em>Queue Management System</em>, I thrive on turning complex problems into clean, structured software.
+                    </p>
+
+                    <p>
+                        Beyond foundational programming in <strong>Java, Python, C, and C++</strong>, I am actively expanding into modern full-stack development, database architecture with <strong>MongoDB</strong>, and continuous software engineering practices.
+                    </p>
+
+                    <div class="stats-counter-strip">
+                        <div class="stat-box">
+                            <div class="stat-number" data-target="3">3+</div>
+                            <div class="stat-label">Core Projects</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-number" data-target="9">9+</div>
+                            <div class="stat-label">Tech Tools</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-number">B.E.</div>
+                            <div class="stat-label">Computer Science</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-number"><i class="fa-solid fa-infinity"></i></div>
+                            <div class="stat-label">Curiosity & Growth</div>
+                        </div>
+                    </div>
+
+                    <div class="personal-details-grid">
+                        <div class="detail-item">
+                            <div class="detail-icon"><i class="fa-solid fa-user-graduate"></i></div>
+                            <div>
+                                <strong>Degree</strong>
+                                <span>B.E. Computer Science & Engg.</span>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-icon"><i class="fa-solid fa-building-columns"></i></div>
+                            <div>
+                                <strong>Institution</strong>
+                                <span>Ramco Institute of Technology</span>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div>
+                                <strong>Location</strong>
+                                <span>Tamil Nadu, India</span>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-icon"><i class="fa-solid fa-heart"></i></div>
+                            <div>
+                                <strong>Interests</strong>
+                                <span>Coding, Web Apps, Problem Solving</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Skills Section -->
+        <section id="skills" class="section skills-section">
+            <div class="section-title">
+                <div class="section-tag">
+                    <i class="fa-solid fa-code"></i>
+                    <span>MY TOOLKIT</span>
+                </div>
+                <h2>Technical Skills</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">A curated collection of languages, frameworks, and technologies I work with</p>
+            </div>
+
+            <!-- Skills Filter Category Tabs -->
+            <div class="skills-filter-container">
+                <button class="skill-tab active" data-filter="all">All Skills</button>
+                <button class="skill-tab" data-filter="languages">Languages</button>
+                <button class="skill-tab" data-filter="web">Web Development</button>
+                <button class="skill-tab" data-filter="tools">Databases & Tools</button>
+            </div>
+
+            <div class="skills-grid" id="skillsGrid">
+                <!-- C -->
+                <div class="skill-card" data-category="languages">
+                    <div class="skill-icon-wrapper lang-c">
+                        <span class="custom-tech-icon">C</span>
+                    </div>
+                    <div class="skill-info">
+                        <h3>C Language</h3>
+                        <span class="skill-badge">Programming</span>
+                    </div>
+                    <p class="skill-desc">Strong grasp of memory pointers, data structures, and procedural computing logic.</p>
+                </div>
+
+                <!-- C++ -->
+                <div class="skill-card" data-category="languages">
+                    <div class="skill-icon-wrapper lang-cpp">
+                        <span class="custom-tech-icon">C++</span>
+                    </div>
+                    <div class="skill-info">
+                        <h3>C++</h3>
+                        <span class="skill-badge">Programming</span>
+                    </div>
+                    <p class="skill-desc">Object-oriented programming, STL collections, and algorithmic problem solving.</p>
+                </div>
+
+                <!-- Java -->
+                <div class="skill-card" data-category="languages">
+                    <div class="skill-icon-wrapper lang-java">
+                        <i class="fa-brands fa-java"></i>
+                    </div>
+                    <div class="skill-info">
+                        <h3>Java</h3>
+                        <span class="skill-badge">Core & OOP</span>
+                    </div>
+                    <p class="skill-desc">Robust application development, class inheritance, polymorphism, and collections.</p>
+                </div>
+
+                <!-- Python -->
+                <div class="skill-card" data-category="languages">
+                    <div class="skill-icon-wrapper lang-python">
+                        <i class="fa-brands fa-python"></i>
+                    </div>
+                    <div class="skill-info">
+                        <h3>Python</h3>
+                        <span class="skill-badge">Programming</span>
+                    </div>
+                    <p class="skill-desc">Clean scripting, rapid prototyping, data manipulation, and modular coding.</p>
+                </div>
+
+                <!-- HTML5 -->
+                <div class="skill-card" data-category="web">
+                    <div class="skill-icon-wrapper lang-html">
+                        <i class="fa-brands fa-html5"></i>
+                    </div>
+                    <div class="skill-info">
+                        <h3>HTML5</h3>
+                        <span class="skill-badge">Web Design</span>
+                    </div>
+                    <p class="skill-desc">Semantic document markup, accessibility standards, and SEO-friendly structure.</p>
+                </div>
+
+                <!-- CSS3 -->
+                <div class="skill-card" data-category="web">
+                    <div class="skill-icon-wrapper lang-css">
+                        <i class="fa-brands fa-css3-alt"></i>
+                    </div>
+                    <div class="skill-info">
+                        <h3>CSS3</h3>
+                        <span class="skill-badge">Styling</span>
+                    </div>
+                    <p class="skill-desc">Modern Flexbox, CSS Grid layouts, responsive UI, gradients, and fluid animations.</p>
+                </div>
+
+                <!-- JavaScript -->
+                <div class="skill-card" data-category="web">
+                    <div class="skill-icon-wrapper lang-js">
+                        <i class="fa-brands fa-js"></i>
+                    </div>
+                    <div class="skill-info">
+                        <h3>JavaScript (ES6+)</h3>
+                        <span class="skill-badge">Frontend Logic</span>
+                    </div>
+                    <p class="skill-desc">Interactive DOM manipulation, asynchronous programming, and event handling.</p>
+                </div>
+
+                <!-- MongoDB -->
+                <div class="skill-card" data-category="tools">
+                    <div class="skill-icon-wrapper lang-mongo">
+                        <i class="fa-solid fa-database"></i>
+                    </div>
+                    <div class="skill-info">
+                        <h3>MongoDB</h3>
+                        <span class="skill-badge">NoSQL Database</span>
+                    </div>
+                    <p class="skill-desc">Document storage, CRUD database operations, and schema organization.</p>
+                </div>
+
+                <!-- VS Code -->
+                <div class="skill-card" data-category="tools">
+                    <div class="skill-icon-wrapper lang-vscode">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+                    <div class="skill-info">
+                        <h3>VS Code</h3>
+                        <span class="skill-badge">Environment</span>
+                    </div>
+                    <p class="skill-desc">Productive IDE workflows, debugging, extensions, and automated formatting.</p>
+                </div>
+
+                <!-- Git & GitHub -->
+                <div class="skill-card" data-category="tools">
+                    <div class="skill-icon-wrapper lang-git">
+                        <i class="fa-brands fa-git-alt"></i>
+                    </div>
+                    <div class="skill-info">
+                        <h3>Git & GitHub</h3>
+                        <span class="skill-badge">Version Control</span>
+                    </div>
+                    <p class="skill-desc">Source code tracking, branching, repository management, and collaboration.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section projects-section">
+            <div class="section-title">
+                <div class="section-tag">
+                    <i class="fa-solid fa-briefcase"></i>
+                    <span>FEATURED WORK</span>
+                </div>
+                <h2>Featured Projects</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Practical applications and software projects built with passion and attention to detail</p>
+            </div>
+
+            <!-- Project Category Filter -->
+            <div class="projects-filter-bar">
+                <button class="proj-filter-btn active" data-proj-filter="all">All Projects</button>
+                <button class="proj-filter-btn" data-proj-filter="web">Web Applications</button>
+                <button class="proj-filter-btn" data-proj-filter="systems">Systems & Logic</button>
+            </div>
+
+            <div class="projects-grid" id="projectsGrid">
+                <!-- Project 1: TalentTrack -->
+                <div class="project-card" data-type="web">
+                    <div class="project-card-header">
+                        <div class="project-num-badge">01</div>
+                        <div class="project-type-icon"><i class="fa-solid fa-chart-line"></i></div>
+                    </div>
+                    <div class="project-card-body">
+                        <span class="project-kicker">Placement & Milestone Intelligence</span>
+                        <h3 class="project-title">TalentTrack</h3>
+                        <p class="project-description">
+                            An enterprise-grade campus placement and student milestone management platform. Features career intelligence, placement readiness scoring (PRS), and real-time student analytics.
+                        </p>
+                        <ul class="project-highlights">
+                            <li><i class="fa-solid fa-check"></i> Campus placement & student milestone tracking</li>
+                            <li><i class="fa-solid fa-check"></i> Placement readiness score (PRS) & career intelligence</li>
+                            <li><i class="fa-solid fa-check"></i> Real-time analytics dashboard & high-performance UI</li>
+                        </ul>
+                    </div>
+                    <div class="project-card-footer">
+                        <div class="project-tech-tags">
+                            <span>React</span>
+                            <span>JavaScript</span>
+                            <span>Analytics</span>
+                            <span>Vercel</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://talent-track-mtrx.vercel.app/" target="_blank" rel="noopener noreferrer" class="proj-link-btn" title="View Live Deployment">
+                                <span>Live Demo</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                            <a href="https://github.com/MTRX-TECH/talent-track" target="_blank" rel="noopener noreferrer" class="proj-icon-btn" title="View Source on GitHub">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Bathroom Queue System -->
+                <div class="project-card" data-type="systems">
+                    <div class="project-card-header">
+                        <div class="project-num-badge">02</div>
+                        <div class="project-type-icon"><i class="fa-solid fa-users-line"></i></div>
+                    </div>
+                    <div class="project-card-body">
+                        <span class="project-kicker">Systems & Logic</span>
+                        <h3 class="project-title">Smart Queue Management System</h3>
+                        <p class="project-description">
+                            An algorithmic queue management and occupancy tracking solution designed to organize users efficiently, compute estimated wait times, and prevent overcrowding in shared facility spaces.
+                        </p>
+                        <ul class="project-highlights">
+                            <li><i class="fa-solid fa-check"></i> FIFO (First In First Out) algorithmic queue logic</li>
+                            <li><i class="fa-solid fa-check"></i> Real-time status indicators (Available / Occupied / Queued)</li>
+                            <li><i class="fa-solid fa-check"></i> Automated token generation and orderly user allocation</li>
+                        </ul>
+                    </div>
+                    <div class="project-card-footer">
+                        <div class="project-tech-tags">
+                            <span>JavaScript</span>
+                            <span>Queue DSA</span>
+                            <span>CSS Grid</span>
+                            <span>UI Logic</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="#contact" class="proj-link-btn" title="Inquire about Project">
+                                <span>Details</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                            <a href="https://github.com/M-MANUSHREE/portfolio" target="_blank" rel="noopener noreferrer" class="proj-icon-btn" title="View Source on GitHub">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Web Portfolio -->
+                <div class="project-card" data-type="web">
+                    <div class="project-card-header">
+                        <div class="project-num-badge">03</div>
+                        <div class="project-type-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                    </div>
+                    <div class="project-card-body">
+                        <span class="project-kicker">Web Development</span>
+                        <h3 class="project-title">Modern Developer Portfolio</h3>
+                        <p class="project-description">
+                            A high-performance, responsive personal website developed with pure modern web technologies to present skills, academic projects, and professional identity with elegant UI/UX aesthetics.
+                        </p>
+                        <ul class="project-highlights">
+                            <li><i class="fa-solid fa-check"></i> Sleek dark neon aesthetic with glassmorphic cards</li>
+                            <li><i class="fa-solid fa-check"></i> Interactive typewriter effect and category filtering</li>
+                            <li><i class="fa-solid fa-check"></i> Zero external JS framework overhead for optimal speed</li>
+                        </ul>
+                    </div>
+                    <div class="project-card-footer">
+                        <div class="project-tech-tags">
+                            <span>HTML5</span>
+                            <span>CSS3 Variables</span>
+                            <span>ES6 JavaScript</span>
+                            <span>Glassmorphism</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="#home" class="proj-link-btn" title="Current Live Website">
+                                <span>Live Demo</span>
+                                <i class="fa-solid fa-circle-play"></i>
+                            </a>
+                            <a href="https://github.com/M-MANUSHREE/portfolio" target="_blank" rel="noopener noreferrer" class="proj-icon-btn" title="View Source on GitHub">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Academic Journey Section -->
+        <section id="education" class="section education-section">
+            <div class="section-title">
+                <div class="section-tag">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <span>ACADEMIC FOUNDATION</span>
+                </div>
+                <h2>Education & Academics</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="education-card-main">
+                <div class="edu-logo-column">
+                    <div class="edu-icon-circle">
+                        <i class="fa-solid fa-building-columns"></i>
+                    </div>
+                    <div class="edu-line"></div>
+                </div>
+                <div class="edu-info-column">
+                    <div class="edu-badge-row">
+                        <span class="edu-time-badge"><i class="fa-regular fa-calendar"></i> Pursuing</span>
+                        <span class="edu-status-badge">Present</span>
+                    </div>
+                    <h3 class="edu-degree">Bachelor of Engineering (B.E.) in Computer Science & Engineering</h3>
+                    <h4 class="edu-college">Ramco Institute of Technology</h4>
+                    <p class="edu-desc">
+                        Undergoing comprehensive training in software engineering principles, computational theory, systems design, and practical software engineering.
+                    </p>
+                    
+                    <div class="coursework-section">
+                        <h5>Key Coursework & Focus Areas:</h5>
+                        <div class="course-tags">
+                            <span>Data Structures & Algorithms</span>
+                            <span>Object-Oriented Programming (OOP)</span>
+                            <span>Database Management Systems (DBMS)</span>
+                            <span>Operating Systems</span>
+                            <span>Computer Networks</span>
+                            <span>Web Technology</span>
+                            <span>Software Engineering</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Learning & Growth Journey Section -->
+        <section id="learning" class="section learning-section">
+            <div class="section-title">
+                <div class="section-tag">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <span>CONTINUOUS PROGRESSION</span>
+                </div>
+                <h2>Learning & Growth</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Milestones, continuous upskilling, and professional development</p>
+            </div>
+
+            <div class="learning-grid">
+                <div class="learning-card">
+                    <div class="learning-card-header">
+                        <div class="learning-step">01</div>
+                        <div class="learning-icon-box"><i class="fa-solid fa-code-branch"></i></div>
+                    </div>
+                    <h3>Programming & Problem Solving</h3>
+                    <p>
+                        Strengthening algorithmic thinking by practicing data structures and competitive programming patterns across C, C++, and Java.
+                    </p>
+                    <div class="learning-footer">
+                        <span class="metric-tag"><i class="fa-solid fa-check-circle"></i> Daily Practice</span>
+                    </div>
+                </div>
+
+                <div class="learning-card">
+                    <div class="learning-card-header">
+                        <div class="learning-step">02</div>
+                        <div class="learning-icon-box"><i class="fa-solid fa-layer-group"></i></div>
+                    </div>
+                    <h3>Full-Stack Web Development</h3>
+                    <p>
+                        Building responsive, accessible user interfaces and exploring backend architectures, RESTful APIs, and MongoDB database integrations.
+                    </p>
+                    <div class="learning-footer">
+                        <span class="metric-tag"><i class="fa-solid fa-check-circle"></i> Practical Projects</span>
+                    </div>
+                </div>
+
+                <div class="learning-card">
+                    <div class="learning-card-header">
+                        <div class="learning-step">03</div>
+                        <div class="learning-icon-box"><i class="fa-solid fa-certificate"></i></div>
+                    </div>
+                    <h3>Certifications & Technical Workshops</h3>
+                    <p>
+                        Actively pursuing online technical certifications, participating in college symposiums, and expanding industry-relevant skills.
+                    </p>
+                    <div class="learning-footer">
+                        <span class="metric-tag"><i class="fa-solid fa-check-circle"></i> Continuous Upskilling</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="section-title">
+                <div class="section-tag">
+                    <i class="fa-solid fa-envelope-open-text"></i>
+                    <span>CONNECT WITH ME</span>
+                </div>
+                <h2>Let's Connect</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Feel free to connect for project collaborations, internship inquiries, or software discussions!</p>
+            </div>
+
+            <div class="contact-wrapper">
+                <div class="contact-info-panel">
+                    <h3>Have a project in mind or want to collaborate?</h3>
+                    <p>
+                        I am always enthusiastic about discussing software development, open-source initiatives, and new internship opportunities. Drop a message!
+                    </p>
+
+                    <div class="contact-cards-list">
+                        <!-- Name Card -->
+                        <div class="contact-card-item">
+                            <div class="contact-item-icon"><i class="fa-solid fa-user"></i></div>
+                            <div class="contact-item-details">
+                                <span class="label">Full Name</span>
+                                <span class="value">Manu Shree M</span>
+                            </div>
+                        </div>
+
+                        <!-- College Card -->
+                        <div class="contact-card-item">
+                            <div class="contact-item-icon"><i class="fa-solid fa-university"></i></div>
+                            <div class="contact-item-details">
+                                <span class="label">Institution</span>
+                                <span class="value">Ramco Institute of Technology</span>
+                            </div>
+                        </div>
+
+                        <!-- Email Card with Copy Action -->
+                        <div class="contact-card-item email-highlight-card">
+                            <div class="contact-item-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="contact-item-details">
+                                <span class="label">Email Address</span>
+                                <span class="value" id="emailAddress">manushreem86@gmail.com</span>
+                            </div>
+                            <button type="button" class="copy-email-btn" id="copyEmailBtn" title="Copy Email to Clipboard">
+                                <i class="fa-regular fa-copy"></i>
+                            </button>
+                        </div>
+
+                        <!-- Location Card -->
+                        <div class="contact-card-item">
+                            <div class="contact-item-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                            <div class="contact-item-details">
+                                <span class="label">Location</span>
+                                <span class="value">Tamil Nadu, India</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Presence -->
+                    <div class="contact-social-row">
+                        <span>Follow & Connect:</span>
+                        <div class="social-btn-group">
+                            <a href="https://github.com/M-MANUSHREE/portfolio" target="_blank" rel="noopener noreferrer" class="social-circle-btn" aria-label="GitHub Profile">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/manushree-m" target="_blank" rel="noopener noreferrer" class="social-circle-btn" aria-label="LinkedIn Profile">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </a>
+                            <a href="mailto:manushreem86@gmail.com" class="social-circle-btn" aria-label="Send Direct Email">
+                                <i class="fa-solid fa-at"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form Panel -->
+                <div class="contact-form-panel">
+                    <form id="contactForm" class="styled-form">
+                        <div class="form-header">
+                            <h4>Send a Message</h4>
+                            <p>Fill out the form below and I'll get back to you promptly.</p>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="name">Your Name <span class="required">*</span></label>
+                            <div class="input-wrapper">
+                                <i class="fa-regular fa-user form-icon"></i>
+                                <input type="text" id="name" name="name" placeholder="e.g. Alex Morgan" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Your Email <span class="required">*</span></label>
+                            <div class="input-wrapper">
+                                <i class="fa-regular fa-envelope form-icon"></i>
+                                <input type="email" id="email" name="email" placeholder="e.g. alex@example.com" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <div class="input-wrapper">
+                                <i class="fa-regular fa-bookmark form-icon"></i>
+                                <input type="text" id="subject" name="subject" placeholder="e.g. Internship Opportunity / Project Collaboration">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Your Message <span class="required">*</span></label>
+                            <div class="input-wrapper textarea-wrapper">
+                                <i class="fa-regular fa-message form-icon"></i>
+                                <textarea id="message" name="message" rows="5" placeholder="Hello Manu Shree, I'd like to discuss..." required></textarea>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary submit-btn" id="submitBtn">
+                            <span>Send Message</span>
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <a href="#home" class="footer-logo">
+                    <span class="logo-bracket">&lt;</span>Manu<span class="logo-dot">Shree</span><span class="logo-bracket">/&gt;</span>
+                </a>
+                <p class="footer-tagline">Building modern software with passion, precision, and purpose.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#education">Education</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="footer-divider"></div>
+
+            <div class="footer-bottom">
+                <p class="copyright">
+                    &copy; 2026 Manu Shree M. All rights reserved. Crafted with care & modern web tech.
+                </p>
+                <div class="footer-socials">
+                    <a href="https://github.com/M-MANUSHREE/portfolio" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/manushree-m" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="mailto:manushreem86@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTopBtn" class="back-to-top" aria-label="Back to top">
+        <i class="fa-solid fa-chevron-up"></i>
+    </button>
+
+    <!-- Toast Notification Container -->
+    <div id="toastNotification" class="toast-notification" role="alert" aria-live="polite">
+        <div class="toast-icon"><i class="fa-solid fa-circle-check"></i></div>
+        <div class="toast-content">
+            <h5 class="toast-title" id="toastTitle">Message Sent!</h5>
+            <p class="toast-msg" id="toastMessage">Thank you! Your message has been received.</p>
+        </div>
+        <button class="toast-close-btn" id="toastClose" aria-label="Close notification">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+    </div>
+
+    <!-- Scripts -->
+    <script src="assets.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
